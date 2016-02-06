@@ -1,7 +1,4 @@
-# Gauge Python
 Python language runner for Gauge
-
-Tested on Python2.7
 
 Install through Gauge
 ---------------------
