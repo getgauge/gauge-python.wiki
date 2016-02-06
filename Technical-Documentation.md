@@ -13,7 +13,13 @@ pip install -r requirements.txt
 
 ### Tests
 ```
-python -m unittest discover
+python install.py --test
+```
+
+### Tests Coverage
+```
+python install.py --test
+coverage report -m
 ```
 
 ###Installing
