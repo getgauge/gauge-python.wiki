@@ -1,6 +1,26 @@
 # Gauge Python
 Python language runner for Gauge
 
+Install through Gauge
+---------------------
+````
+gauge --install python
+pip install getgauge
+````
+
+* Installing specific version
+```
+gauge --install python --plugin-version 0.0.1
+pip install getgauge
+```
+
+### Offline installation
+* Download the plugin from [Releases](https://github.com/kashishm/gauge-python/releases)
+```
+gauge --install python --file gauge-python-0.0.1.zip
+pip install getgauge
+```
+
 Following is the documentation for different features present in Gauge-Python
 
 * __Defining a step__: 
