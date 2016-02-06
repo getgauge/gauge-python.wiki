@@ -1,4 +1,4 @@
-# gauge-python
+# Gauge Python
 Python language runner for Gauge
 
 Tested on Python2.7
@@ -26,6 +26,11 @@ gauge --install python --file gauge-python-0.0.1.zip
 * Python2.7
 * Pip
 * Gauge
+
+### Installing package dependencies
+```
+pip install -r requirements.txt
+```
 
 ### Tests
 ```
