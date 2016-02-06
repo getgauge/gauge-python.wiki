@@ -1,24 +1,6 @@
 Python language runner for Gauge
 
-Install through Gauge
----------------------
-````
-gauge --install python
-````
-
-* Installing specific version
-```
-gauge --install python --plugin-version 0.0.1
-```
-
-### Offline installation
-* Download the plugin from [Releases](https://github.com/kashishm/gauge-python/releases)
-```
-gauge --install python --file gauge-python-0.0.1.zip
-```
-
 # Build from source
-
 ###Requirements
 * Python2.7
 * Pip
