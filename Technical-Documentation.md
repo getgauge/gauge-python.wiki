@@ -1,6 +1,6 @@
 Python language runner for Gauge
 
-# Build from source
+## Build from source
 ###Requirements
 * Python2.7
 * Pip
@@ -34,3 +34,10 @@ python install.py --install
 python install.py
 ````
 This will create a .zip file in bin directory.
+
+##Uploading to PyPI
+
+```
+python setup.py sdist
+twine upload dist/*
+```
