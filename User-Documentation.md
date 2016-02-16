@@ -34,6 +34,20 @@ def hello(a, b):
 
 ```
 
+* __Multiple step names__:
+
+To implement the same function for multiple step names (aka, step aliases), pass an `array` of `strings` as the first argument to `@step()`. For example:
+
+```
+from getgauge.python import step
+
+@step(["Create a user <username>", "Create another user <username>"])
+def hello(a):
+    print ("create {}.".format(a))
+
+```
+
+
 * __Defining Hooks__: 
     * `before_step`
     
@@ -95,3 +109,13 @@ def hello(a, b):
     
     Messages.write_message("After scenario")
     ```
+
+* __Refactoring__:
+
+    `gauge-python` supports refactoring your specifications and step implementations. Refactoring can be done     using the following command signature:
+
+    ```sh
+    $ gauge --refactor "Existing step text" "New step text"
+    ```
+
+    The python runner plugin will alter the step text in the step decorator and function signature.
