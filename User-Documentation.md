@@ -119,3 +119,16 @@ def hello(a):
     ```
 
     The python runner plugin will alter the step text in the step decorator and function signature.
+
+* __Debugging__:
+    Gauge-Python supports debugging your test implementation code using [pbd](https://docs.python.org/2/library/pdb.html).
+
+    ```
+    import pdb
+    ```
+    The typical usage to break into the debugger from a running program is to insert
+
+    ```
+    pdb.set_trace()
+    ```
+    Execution will stop where it finds the above statement and you can debug.
