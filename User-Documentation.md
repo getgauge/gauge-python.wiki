@@ -132,3 +132,14 @@ def hello(a):
     pdb.set_trace()
     ```
     Execution will stop where it finds the above statement and you can debug.
+
+* __Custom screenshot hook__:
+    You can specify a custom function to grab a screenshot on step failure. By default, gauge-python takes screenshot of the current screen using the gauge_screenshot binary.
+
+    Use screenshot decorator on the custom screenshot function and it should return a base64 encoded string of the image data that gauge-python will use as image content on failure.
+
+    ```
+    @screenshot
+    def take_screenshot():
+        return "base64encodedstring"
+    ```
