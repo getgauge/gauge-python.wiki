@@ -89,17 +89,14 @@ def hello(a):
     * Suite Data Store
     
     ```
-    
         from getgauge.python import DataStoreFactory
         
-        DataStoreFactory.get_scenario_data_store().put("hello", 'world')
-        DataStoreFactory.get_scenario_data_store().get("hello")
-        DataStoreFactory.get_spec_data_store().put("hello", 'world')
-        DataStoreFactory.get_spec_data_store().get("hello")
-        DataStoreFactory.get_suite_data_store().put("hello", 'world')
-        DataStoreFactory.get_suite_data_store().get("hello")
-        
-    
+        DataStoreFactory.scenario_data_store().put("hello", 'world')
+        DataStoreFactory.scenario_data_store().get("hello")
+        DataStoreFactory.spec_data_store().put("hello", 'world')
+        DataStoreFactory.spec_data_store().get("hello")
+        DataStoreFactory.suite_data_store().put("hello", 'world')
+        DataStoreFactory.suite_data_store().get("hello")
     ```
 
 * __Custom messages to report__:
