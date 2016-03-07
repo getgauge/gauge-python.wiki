@@ -33,7 +33,7 @@ python install.py --install
 ````
 python install.py
 ````
-This will create a .zip file in bin directory.
+This will create a .zip file in bin directory which can then be uploaded to Github releases.
 
 ##Uploading to PyPI
 
