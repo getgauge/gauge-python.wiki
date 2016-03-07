@@ -1,51 +1,62 @@
 # Gauge Python
 Python language runner for Gauge
 
-Install through Gauge
----------------------
+#### Install
 ````
 gauge --install python
 pip install getgauge
 ````
 
-* Installing specific version
-```
-gauge --install python --plugin-version 0.0.1
-pip install getgauge
-```
+* __Installing specific version__
+    ```
+    gauge --install python --plugin-version 0.0.1
+    pip install getgauge
+    ```
 
-### Offline installation
-* Download the plugin from [Releases](https://github.com/kashishm/gauge-python/releases)
-```
-gauge --install python --file gauge-python-0.0.1.zip
-pip install getgauge
-```
+* __Offline installation__
+    Download the plugin from [Releases](https://github.com/kashishm/gauge-python/releases)
+    ```
+    gauge --install python --file gauge-python-0.0.1.zip
+    pip install getgauge
+    ```
 
-Following is the documentation for different features present in Gauge-Python
+__Following is the documentation for different features present in Gauge-Python__
+
+* __Usage__: If you are new to Gauge, please consult the [Gauge documentation](http://getgauge.io/documentation/user/current/) to know about how Gauge works.
+
+    To initialize a project with gauge-python, in an empty directory run:
+
+    ```sh
+    $ gauge --init python
+    ```
+
+    Run specs:
+
+    ```sh
+    $ gauge specs/
+    ```
 
 * __Defining a step__: 
 
-```
-from getgauge.python import step
+    ```
+    from getgauge.python import step
 
-@step("The word <word> has <number> vowels.")
-def hello(a, b):
-    print ("The word {} has {} vowels.".format(a, b))
+    @step("The word <word> has <number> vowels.")
+    def hello(a, b):
+        print ("The word {} has {} vowels.".format(a, b))
 
-```
+    ```
 
-* __Multiple step names__:
+* __Multiple step names__: To implement the same function for multiple step names (aka, step aliases), pass an `array` of `strings` as the first argument to `@step()`. For example:
 
-To implement the same function for multiple step names (aka, step aliases), pass an `array` of `strings` as the first argument to `@step()`. For example:
+    ```
+    from getgauge.python import step
 
-```
-from getgauge.python import step
+    @step(["Create a user <username>", "Create another user <username>"])
+    def hello(a):
+        print ("create {}.".format(a))
 
-@step(["Create a user <username>", "Create another user <username>"])
-def hello(a):
-    print ("create {}.".format(a))
-
-```
+    ```
 
 
 * __Defining Hooks__: 
@@ -75,7 +86,7 @@ def hello(a):
         Messages.write_message("After scenario")
     
     # with tags
-    @after_scenario("<hello> and <hi>")
+    @after_scenario("<hello> and <hi> or not <hey>")
     def after_scenario_hook():
         print ("after scenario hook with tag")
         Messages.write_message("Before scenario")
