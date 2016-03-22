@@ -2,7 +2,7 @@ Python language runner for Gauge
 
 ## Build from source
 ###Requirements
-* Python2.7
+* Python
 * Pip
 * Gauge
 
