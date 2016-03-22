@@ -20,7 +20,7 @@ pip install getgauge
     pip install getgauge
     ```
 
-> Note: For Python 3 use, getgauge>=0.1.0 and for Python 2, use getguage<=0.0.3
+> Note: For Python 3 use, `pip install getgauge>=0.1.0` and for Python 2, use `pip install getguage<=0.0.3`.
 
 __Following is the documentation for different features present in Gauge-Python__
 
