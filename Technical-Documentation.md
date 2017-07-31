@@ -1,7 +1,7 @@
 Python language runner for Gauge
 
 ## Build from source
-###Requirements
+### Requirements
 * Python
 * Pip
 * Gauge
@@ -22,20 +22,20 @@ python install.py --test
 coverage report -m
 ```
 
-###Installing
+### Installing
 
 ````
 python install.py --install
 ````
 
-###Creating distributable
+### Creating distributable
 
 ````
 python install.py
 ````
 This will create a .zip file in bin directory which can then be uploaded to Github releases.
 
-##Uploading to PyPI
+## Uploading to PyPI
 
 ```
 python setup.py sdist
