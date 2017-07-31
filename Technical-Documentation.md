@@ -35,7 +35,7 @@ python install.py
 ````
 This will create a .zip file in bin directory which can then be uploaded to Github releases.
 
-## Uploading to PyPI
+### Uploading to PyPI
 
 ```
 python setup.py sdist
