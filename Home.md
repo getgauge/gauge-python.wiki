@@ -2,4 +2,4 @@
 Python language runner for [Gauge](https://github.com/getgauge/gauge)
 
 * [User Documentation](https://gauge-python.readthedocs.io)
-* [Technical Documentation](https://github.com/kashishm/gauge-python/wiki/Technical-Documentation)
+* [Technical Documentation](https://gauge-python.readthedocs.io/en/latest/contributing.html#development-guide)
